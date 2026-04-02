@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Bhok Lagyo</title>
+        <link href="style/style.css" rel="stylesheet">
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+        <style>
+           body {background-image: url("image/img.jpeg");
+              background-color: #cccccc;
+            }
+            @media only screen and (max-width:1300px){
+                .container{
+                    width: 100%;  
+                }
+
+                nav{
+                    width: 46.8%;
+                    height: 22.2%;
+                    font-size: 12px;
+                    margin-left: -17px;
+                    padding: 1px;
+                }
+                .logo img{
+                    width: 70px;
+                    height: 40px;
+                }
+                .contactus{
+                    width: 80%;
+                    height: 49%;
+                }
+                .footer{
+                    width: 100%;
+                    height: 20%;
+                }
+                .footer h3{
+                    font-size: 18px;
+                }
+                .footer p{
+                    font-size: 12px;
+                    padding: 4px;
+                }
+                .footer img{
+                    width: 100%;
+                    height:40%;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <div class="navbar">
+                     <!--Adding logo in navigation-->
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="image/download.png" alt="logo" width="160" height="70"><!--adding inline css for logo image-->
+                        </a>
+                    </div>
+                    <!--Adding navigation in navigation bar-->
+                    <nav>
+                        <ul>
+                             <!--linking navigation element with their respective html page-->
+                            <li>
+                                <a href="index.html">Home</a>
+                            </li>
+                            <li>
+                                <a href="contactus.html">Contact Us</a>
+                            </li>
+                            <li>
+                                <a href="Aboutus.html">About us</a>
+                            </li>
+                            <li>
+                                <a href="profile.html">profile</a>
+                            </li>
+                            <li>
+                                <a href="gallery.html">Gallary</a>
+                            </li>
+                            <li>
+                                <a href="registration.html">Registration</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+              
+            </header>
+            <section>
+                <!--creating the form for contactus-->
+                <form class="form">
+                    <div class="contactus">
+                        <p style="background: rgb(190, 66, 66);">Contact Us</p>
+                        <div class="sub">
+                            <div class="nam">
+                                <input class="input" type="text" placeholder="Your Full-Name" id="nam" required>
+                                <input class="input" type="email" placeholder="Your Email Address" required id="email">
+                            </div>
+                            <div class="subject" >
+                                <input class="input" type="text" placeholder="subject" id="subject">
+                            </div>
+                            <div class="msg" >
+                                <textarea class="area" placeholder="Leave a message" id="msg" required></textarea>
+                            </div>
+                            <button class="but" type="submit">Send message</button>
+                        </div>   
+                    </div>
+                </form>
+            </section>
+            <!--footer with icon and company links -->
+            <footer class="footer">
+                <div class="container-1">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <h3>useful Links</h3>
+                            <a href="https://www.rakuten.com/editUserInfos.do?sourceName=Web-Desktop&merchant_id=9528"><p>Discount Coupons</p></a>
+                            <a href="https://www.daraz.com.np/wow/i/np/help-pages/return-policy"><p>Return policy</p></a>
+                            <a href="https://www.accessnow.org/issue/privacy/"><p>Privacy Policy</p></a>
+                            <a href="https://www.iubenda.com/en/"><p>Terms Of Use</p></a>
+                        </div>
+    
+                        <div class="col-md-3">
+                            <h3>Company</h3>
+                            <a href="Aboutus.html"><p>About us</p></a>
+                            <a href="contactus.html"><p>contact us</p></a>
+                            <a>
+                                <button onclick="getLocation()">our location</button>
+                                <p id="demo"></p>
+                            </a>
+                        </div>
+                        <div class="col-md-3">
+                            <h3>Follow us on</h3>
+                            <p><a href="https://www.google.com/"><i class="fa fa-facebook-official"></i>Facebook</a></p>
+                            <p><a href="https://help.twitter.com/forms/signin"><i class="fa fa-twitter"></i>Twiter</a></p>
+                            <p><a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i>Instagram</a></p>
+                            <p><a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i>YouTube</a></p>
+                        </div>
+                        <div class="col-md-3">
+                            <h3>Download App</h3>
+                            <a href="https://play.google.com/store/movies?hl=en"><img src="image/appl.png"></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+        <script src="js/contact.js"></script>
+        <script>
+            var x = document.getElementById("demo");
+            function getLocation() {
+              if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(showPosition);
+              } else { 
+                x.innerHTML = "Geolocation is not supported by this browser.";
+              }
+            }
+            
+            function showPosition(position) {
+              x.innerHTML = "Latitude: " + position.coords.latitude + 
+              "<br>Longitude: " + position.coords.longitude;
+            }
+        </script>
+    </body>
+</html>

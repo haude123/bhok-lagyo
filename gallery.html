@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    *{
+      box-sizing: border-box;
+    }
+    div.gallery {
+      border: 1px solid #ccc;
+    }
+
+    div.gallery:hover {
+      border: 1px solid #777;
+    }
+
+    div.gallery img {
+      width: 90%;
+      height: auto;
+    }
+
+    div.desc {
+      padding: 15px;
+      text-align: center;
+    }
+
+    h1{
+      margin: 5px;
+      text-align: center;
+    }
+    .responsive {
+      padding-right: 20px;
+      float: left;
+      width: 24.99999%;
+      padding-top: 2%;
+      transition: 0.3s;
+    }
+
+    .responsive:hover {
+      box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    }
+
+    .clearfix:after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+  </style>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="navbar">
+      <!--Adding logo in navigation-->
+      <div class="logo">
+        <a href="index.html">
+          <img src="image/download.png" alt="logo" width="160" height="70">
+        </a>
+      </div>
+      <!--Adding navigation in navigation bar-->
+      <nav>
+        <ul>
+          <!--linking navigation element with their respective html page-->
+          <li>
+              <a href="index.html">Home</a>
+          </li>
+          <li>
+              <a href="contactus.html">Contact Us</a>
+          </li>
+          <li>
+              <a href="Aboutus.html">About us</a>
+          </li>
+          <li>
+              <a href="profile.html">profile</a>
+          </li>
+          <li>
+              <a href="gallery.html">Gallary</a>
+          </li>
+          <li>
+              <a href="registration.html">Registration</a>
+          </li>
+        </ul>
+      </nav>
+  </div>
+
+<h1>Ofical partner Gallery</h1>
+<!--giving the description of offical partner-->
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="https://foodmandu.com/">
+      <img src="image/food.jpg" alt="food" width="600" height="400" onclick="openModal();"><!--adding inline css for logo image-->
+    </a>
+    <div class="desc">
+      Order food online from hundreds of popular restaurants in Kathmandu
+      and Lalitpur through our website, mobile app or over the phone. Fou
+      nded in 2010 ...
+    </div>
+  </div>
+</div>
+
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="https://www.kfc.com/">
+      <img src="image/kfc.jfif" alt="kfc" width="600" height="400" onclick="openModal();">
+    </a>
+    <div class="desc">
+      The official Internet headquarters of Kentucky Fried Chicken and 
+      its founder, Colonel Sanders.</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="https://www.metrotarkari.com/">
+      <img src="image/metro.jfif" alt="metro" width="600" height="400" onclick="openModal();">
+    </a>
+    <div class="desc">
+      Metrotarkari has been providing the best products available  
+      delivering at your door-step. Get your supply of vegetables,
+      fruits, meat products,dairy, sprouts ...
+    </div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a target="_blank" href="https://tatomitho.com/">
+      <img src="image/tato.png" alt="tato" width="600" height="400" onclick="openModal();">
+    </a>
+    <div class="desc">
+      TatoMitho is all about providing you with the best, delicious and hot
+      food. Be it collection or delivery, we got you covered whenever, wher
+      ever you want your food ...
+    </div>
+  </div>
+</div>
+
+<div class="clearfix"></div>
+
+<div style="padding:6px;">
+  <p>
+    These are our offical partner you can order this brands food from our website<br>
+    they are as a part of the partner program. Now it is more easier to get brand<br>
+    food by just one click.now its time make your mouth watery by eating our deli<br>
+    cious food ,fresh fruits and vegetables under one web application.
+  </p>
+</div>
+<!--footer with icon and company links -->
+<footer class="footer">
+  <div class="container-1">
+      <div class="row">
+        <div class="col-md-3">
+            <h3>useful Links</h3>
+            <a href="https://www.rakuten.com/editUserInfos.do?sourceName=Web-Desktop&merchant_id=9528"><p>Discount Coupons</p></a>
+            <a href="https://www.daraz.com.np/wow/i/np/help-pages/return-policy"><p>Return policy</p></a>
+            <a href="https://www.accessnow.org/issue/privacy/"><p>Privacy Policy</p></a>
+            <a href="https://www.iubenda.com/en/"><p>Terms Of Use</p></a>
+        </div>
+
+        <div class="col-md-3">
+            <h3>Company</h3>
+            <a href="Aboutus.html"><p>About us</p></a>
+            <a href="contactus.html"><p>contact us</p></a>
+            <a href="https://en.wikipedia.org/wiki/Career"><p>Career</p></a>
+            <a href="https://app.tapfiliate.com/login"><p>Affiliate</p></a>
+        </div>
+        <div class="col-md-3">
+            <h3>Follow us on</h3>
+            <p><a href="https://www.google.com/"><i class="fa fa-facebook-official"></i>Facebook</a></p>
+            <p><a href="https://help.twitter.com/forms/signin"><i class="fa fa-twitter"></i>Twiter</a></p>
+            <p><a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i>Instagram</a></p>
+            <p><a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i>YouTube</a></p>
+        </div>
+        <div class="col-md-3">
+            <h3>Download App</h3>
+            <a href="https://play.google.com/store/movies?hl=en"><img src="image/appl.png"></a>
+        </div>
+      </div>
+  </div>
+</footer>
+<script>
+  function openModal() {
+    document.getElementById("myModal").style.display = "block";
+  }
+</script>
+</body>
+</html>

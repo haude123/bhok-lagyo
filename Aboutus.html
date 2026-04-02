@@ -1,0 +1,142 @@
+<DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Bhok Lagyo</title>
+        <link href="style/style.css" rel="stylesheet">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+        <style>
+            body {background-image: url("image/img.jpeg");
+             background-color: #cccccc;
+           }
+           @media only screen and (max-width:1300px){
+               .aboutus p{
+                   font-size: 14px;
+               }
+               .about{
+                   width: 78%;
+                   height: 70%;
+               }
+               .footer{
+                   height: 17rem;
+               }
+           }
+
+         </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <div class="navbar">
+                     <!--Adding logo in navigation-->
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="image/download.png" alt="logo" width="160" height="70"><!--adding inline css for logo image-->
+                        </a>
+                    </div>
+                    <!--Adding navigation in navigation bar-->
+                    <nav>
+                        <ul> <!--linking navigation element with their respective html page-->
+                            <li>
+                                <a href="index.html">Home</a>
+                            </li>
+                            <li>
+                                <a href="contactus.html">Contact Us</a>
+                            </li>
+                            <li>
+                                <a href="Aboutus.html">About us</a>
+                            </li>
+                            <li>
+                                <a href="profile.html">profile</a>
+                            </li>
+                            <li>
+                                <a href="gallery.html">Gallary</a>
+                            </li>
+                            <li>
+                                <a href="registration.html">Registration</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                
+            </header>
+            <section>
+                <div class="aboutus">
+                    <p>"Our moto is to give a organic and fresh food, fruits and vegetable to a customer"
+                        <br style="text-align: center;">Mr. Sujan Dangol
+                    </p>
+                </div>
+                <body>
+                    <!--This paragraph is visible in display-->
+                    <div class="about">
+                        <header style="text-align: center; font-size: 58px;">About us</header>
+                        <P>Too busy to cook? Working up late ? Sports Night ?<br>
+                            The word Bhoklagyo means craving for food . Anytime you feel the hunger or crave for a burger<br>
+                            just remember us for our delicious food, ready to be delivered<br> at your door step.<br>
+                            Bhoklagyo foods is an online multi-cuisine production and delivery company. Our company<br>
+                            promotes healthy and quality products for your well being. We are here to satisfy your food cravings
+                            <br>with our fast food and provide you with our freshest ingredients made available by our highly<br>experienced chef. 
+                            You can order food, fruits and vegetables from a variety of cuisine and we guarantee the quality of food.<br>
+                            To order, we provide both telecommunication and online food ordering facility. You can order from<br>
+                            our social media sites or call us .
+                        </P>
+                    </div>
+                </body>
+            </section>
+            <!--footer with icon and company links -->
+            <footer class="footer">
+                <div class="container-1">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <!--linking using anchor tag-->
+                            <h3>useful Links</h3>
+                            <a href="https://www.rakuten.com/editUserInfos.do?sourceName=Web-Desktop&merchant_id=9528"><p>Discount Coupons</p></a>
+                            <a href="https://www.daraz.com.np/wow/i/np/help-pages/return-policy"><p>Return policy</p></a>
+                            <a href="https://www.accessnow.org/issue/privacy/"><p>Privacy Policy</p></a>
+                            <a href="https://www.iubenda.com/en/"><p>Terms Of Use</p></a>
+                        </div>
+    
+                        <div class="col-md-3">
+                            <h3>Company</h3>
+                            <a href="Aboutus.html"><p>About us</p></a>
+                            <a href="contactus.html"><p>contact us</p></a>
+                            <a>
+                                <button onclick="getLocation()">our location</button>
+                                <p id="demo"></p>
+                            </a>
+                        </div>
+                        <div class="col-md-3">
+                            <h3>Follow us on</h3>
+                            <p><a href="https://www.google.com/"><i class="fa fa-facebook-official"></i>Facebook</a></p>
+                            <p><a href="https://help.twitter.com/forms/signin"><i class="fa fa-twitter"></i>Twiter</a></p>
+                            <p><a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i>Instagram</a></p>
+                            <p><a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i>YouTube</a></p>
+                        </div>
+                        <div class="col-md-3">
+                            <h3>Download App</h3>
+                            <a href="https://play.google.com/store/movies?hl=en"><img src="image/appl.png"></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+    
+        </div>
+        <script>
+            var x = document.getElementById("demo");
+            function getLocation() {
+              if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(showPosition);
+              } else { 
+                x.innerHTML = "Geolocation is not supported by this browser.";
+              }
+            }
+            
+            function showPosition(position) {
+              x.innerHTML = "Latitude: " + position.coords.latitude + 
+              "<br>Longitude: " + position.coords.longitude;
+            }
+        </script>
+            
+    </body>
+</html>

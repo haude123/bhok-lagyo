@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+  <html>
+    <head>
+      <title>Bhok Lagyo</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link rel="stylesheet" href="style/style.css">
+      <style>
+
+      .col-3 {
+        margin: 20px;
+        width: 29.9%;
+        padding: 20px;
+        height: 420px; /* Should be removed. Only for demonstration */
+        border: 2px solid #000;
+        box-shadow: 0 4px 4px 0 rgba(80, 91, 241, 0.603);
+        text-align: center;
+        font-family: arial;
+        height: 420px;
+        display: inline-block;
+
+      }
+      .title {
+        color: grey;
+        font-size: 18px;
+        padding: 10px;
+      }
+      .row:after {
+        margin-left: 10px;
+        content: "";
+        display: table;
+        clear: both;
+      }
+      button {
+        border: none;
+        outline: 0;
+        display: inline-block;
+        padding: 5px;
+        color: white;
+        background-color: #000;
+        text-align: center;
+        cursor: pointer;
+        width: 100%;
+        font-size: 18px;
+      }
+
+      .social{
+        text-decoration: none;
+        font-size: 18px;
+        color: black;
+      }
+
+      button:hover, a:hover {
+        opacity: 0.7;
+      }
+      @media only screen and (max-width:1300px){
+        .row{
+          width: 100%;
+        }
+        .col-3{
+          width: 50%;
+          margin-left: 100px;
+          height: 30%;
+        }
+        .col-3 img{
+          width: 80%;
+          height: 50%;
+
+        }
+
+      }
+      </style>
+    </head>
+    <body>
+      <div class="container">
+        <header>
+          <div class="navbar">
+             <!--Adding logo in navigation-->
+            <div class="logo">
+              <a href="index.html">
+                <img src="image/download.png" alt="logo" width="160" height="70"><!--adding inline css for logo image-->
+              </a>
+            </div>
+            <!--Adding navigation in navigation bar-->
+            <nav>
+              <ul> <!--linking navigation element with their respective html page-->
+                <li>
+                  <a href="index.html">Home</a>
+                </li>
+                <li>
+                  <a href="contactus.html">Contact Us</a>
+                </li>
+                <li>
+                  <a href="Aboutus.html">About us</a>
+                </li>
+                <li>
+                  <a href="profile.html">profile</a>
+                </li>
+                <li>
+                  <a href="gallery.html">Gallary</a>
+                </li>
+                <li>
+                  <a href="registration.html">Registration</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+       </header>
+        <section>
+          <!--adding company profile and staff profile-->
+          <div class="row">
+            <div class="card col-3">
+              <img src="image/download.png" style="widows: 250px; height: 190px;">
+              <h5>Bhok Lagyo</h5>
+              <p class="title">Company</p>
+              <p>Tokha,Kathmandu</p>
+              <div style="margin: 24px 0;" class="social">
+                <a href="https://mail.google.com/mail/u/0/#inbox"><i class="fa fa-google"></i></a> 
+                <a href="https://www.youtube.com/channel/UC8wKBea9hUq8xBLqtIET3lg?view_as=subscriber"><i class="fa fa-youtube"></i></a>  
+                <a href="https://www.instagram.com/barcelona_virus/"><i class="fab fa-instagram"></i></a>  
+                <a href="https://www.facebook.com/sujan.dongol.581"><i class="fa fa-facebook"></i></a> 
+              </div>
+              <p><a href="https://www.google.com/"><button>contact</button></a></p>
+            </div>
+            <div class="card col-3">
+              <img src="image/abx.jpg" style="widows: 250px; height: 190px;">
+              <h5>Sujan Dangol</h5>
+              <p class="title">CEO & Founder</p>
+              <p>Wolverhamptom University</p>
+              <div style="margin: 24px 0;" class="social">
+                <a href="https://mail.google.com/mail/u/0/#inbox"><i class="fa fa-google"></i></a> 
+                <a href="https://www.youtube.com/channel/UC8wKBea9hUq8xBLqtIET3lg?view_as=subscriber"><i class="fa fa-youtube"></i></i></a>  
+                <a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i></a>  
+                <a href="https://www.facebook.com/sujan.dongol.581"><i class="fa fa-facebook"></i></a> 
+              </div>
+              <p><a href="https://www.google.com/"><button>contact</button></a></p>
+            </div>
+            <div class="card col-3">
+              <img src="image/sudar.jpg" alt="John" style="widows: 250px; height: 190px;">
+              <h5>Sudarshan Gautam</h5>
+              <p class="title">apple</p>
+              <p>Herald University</p>
+              <div style="margin: 24px 0;" class="social">
+                <a href="https://www.facebook.com/sudarshan.gautam.7545"><i class="fa fa-dribbble"></i></a> 
+                <a href="https://www.facebook.com/sudarshan.gautam.7545"><i class="fa fa-twitter"></i></a>  
+                <a href="https://www.facebook.com/sudarshan.gautam.7545"><i class="fa fa-linkedin"></i></a>  
+                <a href="https://www.facebook.com/sudarshan.gautam.7545"><i class="fa fa-facebook"></i></a> 
+              </div>
+              <p><a href="https://www.google.com/"><button>contact</button></a></p>
+            </div>
+          </div>
+        </section>
+        <!--footer with icon and company links -->
+        <footer class="footer">
+          <div class="container-1">
+              <div class="row">
+                  <div class="col-md-3">
+                      <h3>useful Links</h3>
+                      <a href="https://www.rakuten.com/editUserInfos.do?sourceName=Web-Desktop&merchant_id=9528"><p>Discount Coupons</p></a>
+                      <a href="https://www.daraz.com.np/wow/i/np/help-pages/return-policy"><p>Return policy</p></a>
+                      <a href="https://www.accessnow.org/issue/privacy/"><p>Privacy Policy</p></a>
+                      <a href="https://www.iubenda.com/en/"><p>Terms Of Use</p></a>
+                  </div>
+
+                  <div class="col-md-3">
+                    <h3>Company</h3>
+                    <a href="Aboutus.html"><p>About us</p></a>
+                    <a href="contactus.html"><p>contact us</p></a>
+                    <a>
+                      <button onclick="getLocation()">our location</button>
+                      <p id="demo"></p>
+                    </a>
+                  </div>
+                  <div class="col-md-3">
+                      <h3>Follow us on</h3>
+                      <p><a href="https://www.google.com/"><i class="fa fa-facebook-official"></i>Facebook</a></p>
+                      <p><a href="https://help.twitter.com/forms/signin"><i class="fa fa-twitter"></i>Twiter</a></p>
+                      <p><a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i>Instagram</a></p>
+                      <p><a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i>YouTube</a></p>
+                  </div>
+                  <div class="col-md-3">
+                      <h3>Download App</h3>
+                      <a href="https://play.google.com/store/movies?hl=en"><img src="image/appl.png"></a>
+                  </div>
+              </div>
+          </div>
+      </footer>
+      </div>
+      <script>
+        var x = document.getElementById("demo");
+        function getLocation() {
+          if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(showPosition);
+          } else { 
+            x.innerHTML = "Geolocation is not supported by this browser.";
+          }
+        }
+        
+        function showPosition(position) {
+          x.innerHTML = "Latitude: " + position.coords.latitude + 
+          "<br>Longitude: " + position.coords.longitude;
+        }
+    </script>
+    </body>
+  </html>

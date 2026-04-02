@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>login or registration</title>
+        <link rel="stylesheet" type="text/css" href="style/style.css">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+        <style>
+            
+            body {
+                background-image: url("image/img.jpeg");
+            }
+
+            .container {
+                background: #f6f5f7;
+                font-family: 'Montserrat', sans-serif;
+                margin-top: 35px;
+                border-radius: 10px;
+                box-shadow: 0 14px 28px rgba(0,0,0,0.25),0 10px 10px rgba(0,0,0,0.22);      
+                position: relative;
+                max-width: 60%;
+                height: 500px;
+                margin-left: 25%;
+            }
+            span {
+                font-size: 12px;
+                font-family:  sans-serif;
+            }
+
+            .container a {
+                font-size: 14px;
+                text-decoration: none;
+                margin: 15px 0;
+            }
+
+            button {
+                border-radius: 20px;
+                border: 1px solid #FF4B2B;
+                background-color: #FF4B2B;
+                color: #FFFFFF;
+                font-size: 12px;
+                font-weight: bold;
+                padding: 12px 45px;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                margin-top: 20px;
+            }
+
+            button:active {
+                transform: scale(0.95);
+            }
+
+            button:focus {
+                outline: none;
+            }
+
+            form {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                padding: 0 50px;
+                height: 100%;
+                text-align: center;
+            }
+
+            input {
+                background-color: #eee;
+                border: none;
+                padding: 12px 15px;
+                margin: 15px 0;
+                width: 100%;
+            }
+
+           
+
+            .form-container {
+
+                top: 0;
+                height: 100%;
+            }
+
+
+            .sign-in-container {
+                margin-top: 20px;
+                margin-left: 50%;
+                margin-right: 50%;
+                width: 60%;
+            }
+
+            .social-container {
+                margin: 20px 0;
+            }
+            
+
+            .social-container a {
+                border: 1px solid #DDDDDD;
+                border-radius: 50%;
+                display: inline-flex;
+                justify-content: center;
+                align-items: center;
+                margin: 0 5px;
+                height: 40px;
+                width: 40px;
+            }
+            .footer .row{
+                margin-left: 20px;
+            }
+            .footer h3{
+                font-size: 19px;
+                margin: 25px 0px;
+            }
+            .footer p{
+                font-size: 15px;
+                padding: 4px;
+            }
+            @media only screen and (max-width:1300px){
+               .form-container{
+                   width: 100%;
+               }
+               input{
+                   width: 100%;
+               }
+               nav{
+                   margin-left: -7%;
+                   margin-right: -5%;
+               }
+               .col-md-3{
+                    float: left;
+                }
+                .col-md-3{
+                    display: inline-block;
+                    width: 25%;
+                    padding: 10px;
+                    height: 280px;/* Should be removed. Only for demonstration */
+                }
+                footer{
+                    width: 100%;
+                    height: 20%;
+                }
+                .footer h3{
+                    font-size: 15px;
+                }
+                .footer p{
+                    font-size: 11px;
+                    padding: 3px;
+                }
+                .footer img{
+                    width: 80%;
+                    height:40%;
+                }
+            }
+            
+        </style>
+    </head>
+    <header>
+        <a></a>
+        <div class="navbar">
+             <!--Adding logo in navigation-->
+            <div class="logo">
+                <a href="index.html">
+                    <img src="image/download.png" alt="logo" width="160" height="70"><!--adding inline css for logo image-->
+                </a>
+            </div>
+            <!--Adding navigation in navigation bar-->
+            <nav>
+                <ul>
+                    <!--linking navigation element with their respective html page-->
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="contactus.html">Contact Us</a>
+                    </li>
+                    <li>
+                        <a href="Aboutus.html">About us</a>
+                    </li>
+                    <li>
+                        <a href="profile.html">profile</a>
+                    </li>
+                    <li>
+                        <a href="gallery.html">Gallary</a>
+                    </li>
+                    <li>
+                        <a href="registration.html">Registration</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <body>
+        <!--creating login form with icon using json server-->
+        <div class="box">
+            <div class="container" id="box">
+                <form id="login">
+                    <div class="form-container sign-in-container">
+                        <form>
+                            <h1>Log In</h1>
+                            <div class="social-container">
+                                <a href="https://www.facebook.com/" class="social"><i class="fa fa-facebook"></i></a>
+                                <a href="https://www.google.com/" class="social"><i class="fa fa-google"></i></a>
+                                <a href="https://np.linkedin.com/" class="social"><i class="fa fa-linkedin"></i></a>
+                            </div>
+                            <span>or use your account</span>
+                            <input type="email" name="email" placeholder="Email" id="email" required>
+                            <input type="password" name="password" placeholder="Password" id="pass" pattern=".{6}" title="password must be at least 6 character" required>
+                            <a href="registration.html">Forgot Your Password</a>
+                            <button>Log In</button>
+                            <label>OR</label>
+                            <a href="registration.html"><label>Sign Up</label></a>
+                        </form>
+                    </div>
+                </form>
+            </div>
+            <!--adding javascript and axios-->
+            <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+            <script src="js/user.js"></script>
+            <script src="js/login.js"></script>
+            <script src="js/app.js"></script>
+        </div>
+    </body>
+    <!--footer with icon and company links -->
+    <footer class="footer">
+        <div class="container-1">
+            <div class="row">
+                <div class="col-md-3">
+                    <h3>useful Links</h3>
+                    <a href="https://www.rakuten.com/editUserInfos.do?sourceName=Web-Desktop&merchant_id=9528"><p>Discount Coupons</p></a>
+                    <a href="https://www.daraz.com.np/wow/i/np/help-pages/return-policy"><p>Return policy</p></a>
+                    <a href="https://www.accessnow.org/issue/privacy/"><p>Privacy Policy</p></a>
+                    <a href="https://www.iubenda.com/en/"><p>Terms Of Use</p></a>
+                </div>
+
+                <div class="col-md-3">
+                    <h3>Company</h3>
+                    <a href="Aboutus.html"><p>About us</p></a>
+                    <a href="contactus.html"><p>contact us</p></a>
+                    <a href="https://en.wikipedia.org/wiki/Career"><p>Career</p></a>
+                    <a href="https://app.tapfiliate.com/login"><p>Affiliate</p></a>
+                </div>
+                <div class="col-md-3">
+                    <h3>Follow us on</h3>
+                    <p><a href="https://www.google.com/"><i class="fa fa-facebook-official"></i>Facebook</a></p>
+                    <p><a href="https://help.twitter.com/forms/signin"><i class="fa fa-twitter"></i>Twiter</a></p>
+                    <p><a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i>Instagram</a></p>
+                    <p><a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i>YouTube</a></p>
+                </div>
+                <div class="col-md-3">
+                    <h3>Download App</h3>
+                    <a href="https://play.google.com/store/movies?hl=en"><img src="image/appl.png"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</html>

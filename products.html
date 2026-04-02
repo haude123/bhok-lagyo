@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Bhok Lagyo</title>
+        <link href="style/style.css" rel="stylesheet">
+        <link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+        <style>
+            .single-product{
+                width: 100%;
+                height: 100%;
+            }
+            .line{
+                display:flex;
+            }
+            .piza img {
+                height: 280px;
+                margin-top: 20%;
+                margin-left:80%;
+            }
+            .col-md-7{
+                height: 250px;
+                display: block;
+                margin-left:30%;
+                margin-right: 0;
+                margin-top: 2%;
+            }
+            button{
+                background: orange;
+                color: white;
+                border-radius: 5px 5px 5px 5px;
+                cursor: pointer;
+                padding: 7px;
+                font-family: sans-serif;
+                border: none;
+                font-size: 16px;
+            }
+            button:focus {
+                outline: none;
+            }
+            .product-description{
+                margin-top:4% ;
+                margin-left: 15%;
+            }
+            .product-description p{
+                text-align: justify;
+                padding: 10px;
+                word-spacing: 0.8px;
+                
+            }
+            @media only screen and (max-width:1300px){
+                .single-product{
+                    width: 100%;
+                }
+                .piza img{
+                    width: 100%;
+                    margin-left: 50px;
+                    height: 250px;
+                }
+                button{
+                    margin-top: 5px;
+                }
+                .product-description{
+                    margin-top: 60px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="navbar">
+                <div class="top-nav">
+                     <!--Adding logo in navigation-->
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="image/download.png" alt="logo" width="160" height="70"><!--adding inline css for logo image-->
+                        </a>
+                    </div>
+                </div>
+                <!--Adding navigation in navigation bar-->
+             <nav>
+                <ul> <!--linking navigation element with their respective html page-->
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="contactus.html">Contact Us</a>
+                    </li>
+                    <li>
+                        <a href="Aboutus.html">About us</a>
+                    </li>
+                    <li>
+                        <a href="profile.html">profile</a>
+                    </li>
+                    <li>
+                        <a href="gallery.html">Gallary</a>
+                    </li>
+                    <li>
+                        <a href="registration.html">Registration</a>
+                    </li>
+                </ul>
+             </nav>>
+            </div>
+        </div>
+
+        <!--single products with description-->
+        <section class="single-product">
+            <div class="case" id="1">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/pizza.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: Cheese Pizza</p>
+                        <p><br>Product code: f001</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Foodmandu</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; text-align: justify;">product-description</p>
+                <p>
+                   Pizza is a savory dish of Italian origin consisting of a usually<br> 
+                   flattened base of leavened wheat-based dough topped with tomatoe<br> 
+                   cheese, and often various other ingredients which is then bakedd<br>  
+                   high temperature, traditionally in a wood-fired oven. A small pi<br>
+                   is sometimes called a pizzetta.
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="2">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/burger.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; text-align: justify;"><br>Product Info</p>
+                        <p><br>Product Name: Burger</p>
+                        <p><br>Product code: f002</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Foodmandu</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>A hamburger (also burger for short) is a sandwich consisting of one or<br>
+                   more cooked patties of ground meat, usually beef, placed inside a slic<br>
+                   bread roll or bun. The patty may be pan fried, grilled, smoked[1] or f<br>
+                   broiled. Hamburgers are often served with cheese, lettuce, tomato, oni<br>
+                   pickles, bacon, or chiles; condiments such as ketchup, mustard, mayonn<br>
+                   relish, or a "special
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="3">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/momo.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: Chicken Momo</p>
+                        <p><br>Product code: f003</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Foodmandu</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>Momo is a type of East and South Asian steamed filled dumpling, popular<br>
+                   across the Indian subcontinent and the Himalayan regions of South Asia.<br>
+                   [1] Momos are native to Southwest Chinese region of Tibet, Bhutan, Nepa<br>
+                   North Indian region of Ladakh,[1] Northeast Indian regions of Sikkim, <br>
+                   and Arunachal Pradesh,[1] and East Indian region of Darjeeling.
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="4">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/french.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: French-fried</p>
+                        <p><br>Product code: f004</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Tato Mitho</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>French fries, or simply fries (North American English), chi<br>
+                   and Commonwealth English, Hiberno-English),[1] finger chips<br>
+                   (Indian English),[2] or French-fried potatoes, are batonnet<br>
+                   -cut deep-fried potatoes.French fries are served hot, eith<br>
+                   crispy, and are generally eaten as part of lunch or dinner<br>
+                   themselves as a snack, and they commonly appear on the men<br>
+                   fast food restaurants, pubs, and bars. 
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="5">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/dragon.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: dragon Fruit</p>
+                        <p><br>Product code: fr01</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Metro-Tarkari</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>A pitaya or pitahaya is the fruit of several different cactus species<br>
+                   indigenous to the Americas. Pitaya usually refers to fruit of the gen<br>
+                   Stenocereus, while pitahaya or dragon fruit refers to fruit of the ge<br>
+                   Hylocereus, both in the family Cactaceae.indigenous to the Americasgg<br> 
+                   Pitaya usually refers to fruit of the genus Stenocereus, while pitaha<br>
+                   Stenocereus, while pitahaya or dragon fruit refers to fruit of  genus<br>
+                   Hylocereus, both in the family Cact
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="6">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/kiwi.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: Kiwi Fruit</p>
+                        <p><br>Product code: fr02</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Metro-Tarkari</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>The kiwifruit, or Chinese gooseberry, originally grew wild in China<br>
+                   Kiwis are a nutrient-dense food — they are rich in in nutrients and<br>
+                    in calories. A schoolteacher introduced the fruit to New Zealand i<br>
+                    1904, upon returning from China with seeds. The New Zealanders cal<br>
+                    it “kiwi” after their national bird. 
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="7">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza" style="margin-right: 18%;">
+                            <a href="index.html"><img src="image/straw.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: StrawBerry</p>
+                        <p><br>Product code: fr03</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Metro-Tarkari</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>The garden strawberry is a widely grown hybrid species of the genus<br>
+                   Fragaria, collectively known as the strawberries, which are cultiva<br>
+                   worldwide for their fruit. The fruit is widely appreciated for its<br>
+                   characteristic aroma, bright red color, juicy texture, and sweetne<br>
+                   Fragaria, collectively known as the strawberries, which are cultiv<br>
+                   worldwide for their fruit. The fruit is widely appreciated for it<br>
+                   characteristic aroma, bright red color, juicy texture, and sweetn
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="8">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/mango.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: mango</p>
+                        <p><br>Product code: fr04</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Metro-Tarkari</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>A mango is a stone fruit produced from numerous species of tropical tree<br>
+                   belonging to the flowering plant genus Mangifera, cultivated mostly for <br>
+                   their edible fruit. Most of these species are found in nature as wild,on<br>
+                   mangoes. The genus belongs to the cashew family Anacardiaceae 
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="9">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza" style="margin-right: 20%;">
+                            <a href="index.html"><img src="image/beet.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: Beet Root</p>
+                        <p><br>Product code: v001</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Metro-Tarkari</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>Chard or Swiss chard is a green leafy vegetable. In the culti<br>
+                   Flavescens-Group, the leaf stalks are large and often prepare<br>
+                   from the leaf blade; the Cicla-Group is the leafy spinach bee<br>
+                   Chard or Swiss chard is a green leafy vegetable. In the culti<br>
+                   Flavescens-Group, the leaf stalks are large and often prepare<br>
+                   from the leaf blade; the Cicla-Group is the leafy spinach beet
+                </p>
+            </div>
+        </section>
+        <section class="single-product">
+            <div class="case" id="10">
+                <div class="line">
+                    <div class="col-md-5">
+                        <div class="piza" id="piza">
+                            <a href="index.html"><img src="image/tamarillo.jfif" class="d-block w-100"></a>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <p style="font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"><br>Product Info</p>
+                        <p><br>Product Name: tamarillo</p>
+                        <p><br>Product code: v002</p>
+                        <div class="rating">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-o"></i>
+                        </div>
+                        <p><br>Available:Packed</p>
+                        <p><br>Condition: Fresh</p>
+                        <p><br>Brand: Metro-Tarkari</p>
+                        <label><br>Quantity:</label>
+                        <input type="text" value="1" maxlength=1 size="1">
+                        <button type="button" class="sec-btn" onclick="alert('Added successfully to the Cart')">Add To Cart</button>
+                        <button type="button" class="sec-btn" id="buy" onclick="alert('successfull')">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+             <!-- this is a product description-->
+            <div class="product-description">
+                <p style="font-size: 24px; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">product-description</p>
+                <p>The tamarillo is a small tree or shrub in the flowering plant family<br>
+                    Solanaceae (the nightshade family). It is best known as the species<br>
+                    that bears the tamarillo, an egg-shaped edible fruit.[2] It is also<br>
+                    known as the tree tomato,[3] tomate de árbol, tomate andino, tomate<br>
+                    serrano, blood fruit, tomate de yuca, tomate de españa, sachatomate<br>
+                    berenjena and tamamoro in South America, and terong Belanda (Dutch <br>
+                    in Indonesia.
+                </p>
+            </div>
+        </section>
+        <!--footer with icon and company links -->
+        <footer class="footer">
+            <div class="container-1">
+                <div class="row">
+                    <div class="col-md-3">
+                        <h3>useful Links</h3>
+                        <a href="https://www.rakuten.com/editUserInfos.do?sourceName=Web-Desktop&merchant_id=9528"><p>Discount Coupons</p></a>
+                        <a href="https://www.daraz.com.np/wow/i/np/help-pages/return-policy"><p>Return policy</p></a>
+                        <a href="https://www.accessnow.org/issue/privacy/"><p>Privacy Policy</p></a>
+                        <a href="https://www.iubenda.com/en/"><p>Terms Of Use</p></a>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h3>Company</h3>
+                        <a href="Aboutus.html"><p>About us</p></a>
+                        <a href="contactus.html"><p>contact us</p></a>
+                        <a>
+                            <button onclick="getLocation()">our location</button>
+                            <p id="demo"></p>
+                        </a>
+                    </div>
+                    <div class="col-md-3">
+                        <h3>Follow us on</h3>
+                        <p><a href="https://www.google.com/"><i class="fa fa-facebook-official"></i>Facebook</a></p>
+                        <p><a href="https://help.twitter.com/forms/signin"><i class="fa fa-twitter"></i>Twiter</a></p>
+                        <p><a href="https://www.instagram.com/barcelona_virus/"><i class="fa fa-instagram"></i>Instagram</a></p>
+                        <p><a href="https://www.youtube.com/"><i class="fa fa-youtube-play"></i>YouTube</a></p>
+                    </div>
+                    <div class="col-md-3">
+                        <h3>Download App</h3>
+                        <a href="https://play.google.com/store/movies?hl=en"><img src="image/appl.png"></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script>
+            var x = document.getElementById("demo");
+            function getLocation() {
+              if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(showPosition);
+              } else { 
+                x.innerHTML = "Geolocation is not supported by this browser.";
+              }
+            }
+            
+            function showPosition(position) {
+              x.innerHTML = "Latitude: " + position.coords.latitude + 
+              "<br>Longitude: " + position.coords.longitude;
+            }
+        </script>
+    </body>
+</html>
